@@ -1,6 +1,6 @@
 # Hi, I'm Srikar 👋
 
-B.Tech CSE (Data Science) student at K.R. Mangalam University, Hyderabad-based. I build **backend systems and applied ML that can prove they work**: tested, benchmarked, and honest about their limits.
+B.Tech CSE (Data Science) student at K.R. Mangalam University in Gurugram, Haryana. I build **backend systems and applied ML that can prove they work**: tested, benchmarked, and honest about their limits.
 
 🎯 Looking for **SDE / ML engineering internships for summer 2027**.
 
